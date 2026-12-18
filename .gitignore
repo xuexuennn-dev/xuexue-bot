@@ -12,3 +12,5 @@ reports/
 .pytest_cache/
 *.key
 *.pem
+
+uv.lock
