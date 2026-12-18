@@ -61,6 +61,7 @@ def build_bot(publish: bool, skip_previously_forecasted: bool) -> XuexueForecast
             "default": GeneralLlm(model=models[0], temperature=0.3, timeout=90, allowed_tries=2),
             "parser": GeneralLlm(model=parser_model, temperature=0.0, timeout=60, allowed_tries=2),
             "summarizer": GeneralLlm(model=parser_model, temperature=0.0, timeout=60, allowed_tries=2),
+            "researcher": "no_research",
         },
     )
 
