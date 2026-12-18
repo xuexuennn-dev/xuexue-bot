@@ -1,8 +1,8 @@
 name: Run xuexue-bot
 
 on:
-  schedule:
-    - cron: "15 * * * *"
+  # Scheduled runs execute on Tencent VPS via systemd (xuexue-bot.timer).
+  # Keep manual dispatch only to avoid duplicate hourly GitHub Actions failures.
   workflow_dispatch:
     inputs:
       mode:
