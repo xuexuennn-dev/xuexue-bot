@@ -1,0 +1,11 @@
+[Unit]
+Description=Run xuexue-bot every 30 minutes to catch 3-hour FutureEval/MiniBench windows
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=30min
+RandomizedDelaySec=60
+Persistent=true
+
+[Install]
+WantedBy=timers.target

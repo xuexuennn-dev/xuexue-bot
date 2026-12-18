@@ -1,0 +1,13 @@
+[Unit]
+Description=Metaculus FutureEval Forecasting Bot (xuexue-bot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/xuexue-bot
+ExecStart=/root/.local/bin/uv run python main.py --mode tournament
+Environment=PYTHONUNBUFFERED=1
+TimeoutStartSec=1500
+StandardOutput=journal
+StandardError=journal
