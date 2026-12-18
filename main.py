@@ -9,6 +9,8 @@ import os
 import sys
 from pathlib import Path
 
+os.environ.setdefault("LITELLM_LOCAL_MODEL_COST_MAP", "True")
+
 from dotenv import load_dotenv
 from forecasting_tools import GeneralLlm, MetaculusClient
 
